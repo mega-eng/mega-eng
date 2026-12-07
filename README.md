@@ -20,9 +20,9 @@ Computer Engineering graduate (King Khalid University, 2026) and AI Engineering 
 Computer Engineer (Tamheer Trainee) at **Saudi Albab Alali**. I rebuilt the bilingual company website ([albab-alali.com.sa](https://albab-alali.com.sa)) and built **Aali**, its in-browser AI assistant (91.9% intent accuracy on unseen questions, no external API).
 
 ### 🛠️ Tech
-**AI/ML:** Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · OpenCV · DINOv2 · CLIP
-**LLMs & NLP:** RAG · BM25 · Prompt engineering · Gemini API · LLM evaluation
-**Web & Deploy:** FastAPI · React · TypeScript · Docker · Gradio · Cloudflare Workers · Git · Linux · SQL
+- **AI/ML:** Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · OpenCV · DINOv2 · CLIP
+- **LLMs & NLP:** RAG · BM25 · Prompt engineering · Gemini API · LLM evaluation
+- **Web & Deploy:** FastAPI · React · TypeScript · Docker · Gradio · Cloudflare Workers · Git · Linux · SQL
 
 ### 📫 Contact
 [Portfolio](https://mega-eng.github.io/My-life-/) · [LinkedIn](https://linkedin.com/in/mohammed-al-hamoud-5m) · alhamoud.eng@gmail.com
